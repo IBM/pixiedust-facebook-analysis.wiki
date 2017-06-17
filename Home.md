@@ -74,9 +74,9 @@ When the reader has completed this journey, they will understand how to:
 # Featured technologies
 
 * [Jupyter Notebooks](http://jupyter.org/): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text.
-* [Cognitive](https://developer.ibm.com/watson/): Watson is a cognitive technology that can think like a human.
-* [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/): Beautiful Soup is a Python library for pulling data out of HTML and XML files.
 * [PixieDust](https://github.com/ibm-cds-labs/pixiedust): PixieDust is an open source helper library that works as an add-on to Jupyter notebooks to improve the user experience of working with data.
+* [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/): Beautiful Soup is a Python library for pulling data out of HTML and XML files.
+* [Cognitive](https://developer.ibm.com/watson/): Watson is a cognitive technology that can think like a human.
 * Data science
 * Python
 
