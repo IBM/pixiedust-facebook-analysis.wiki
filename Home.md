@@ -1,6 +1,6 @@
 # Short Name
 
-Uncover insights from Facebook with PixieDust and a cognitive Jupyter notebook.
+Uncover insights from Facebook with PixieDust and a cognitive Jupyter notebook
 
 # Short Description
 
@@ -65,15 +65,20 @@ When the reader has completed this journey, they will understand how to:
 
 # Included components
 
+* [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
+* [Bluemix Object Storage](https://console.ng.bluemix.net/catalog/services/object-storage/?cm_sp=dw-bluemix-_-code-_-devcenter): A Bluemix service that provides an unstructured cloud data store to build and deliver cost effective apps and services with high reliability and fast speed to market.
 * [Watson Tone Analyzer](https://www.ibm.com/watson/developercloud/tone-analyzer.html): Uses linguistic analysis to detect communication tones in written text.
 * [Watson Natural Language Understanding](https://www.ibm.com/watson/developercloud/natural-language-understanding.html): Natural language processing for advanced text analysis.
-* VR
+* [Visual Recognition](https://www.ibm.com/watson/developercloud/visual-recognition.html): Understand image content.
 
 # Featured technologies
 
-* Data science
+* [Jupyter Notebooks](http://jupyter.org/): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text.
 * [Cognitive](https://developer.ibm.com/watson/): Watson is a cognitive technology that can think like a human.
-* [Node.js](https://nodejs.org/en/): An asynchronous event driven JavaScript runtime, designed to build scalable applications.
+* [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/): Beautiful Soup is a Python library for pulling data out of HTML and XML files.
+* [PixieDust](https://github.com/ibm-cds-labs/pixiedust): PixieDust is an open source helper library that works as an add-on to Jupyter notebooks to improve the user experience of working with data.
+* Data science
+* Python
 
 # Blog
 
