@@ -8,7 +8,7 @@ Enrich unstructured data from Facebook using a Jupyter notebook with visual reco
 
 # Offering Type
 
-Data Analytics
+Cognitive
 
 # Introduction
 
