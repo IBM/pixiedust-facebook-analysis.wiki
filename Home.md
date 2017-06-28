@@ -87,4 +87,5 @@ When the reader has completed this journey, they will understand how to:
 
 # Links
 
-* todo
+* [Facebook Analytics Developer Docs](https://developers.facebook.com/docs/analytics)
+* [A Robot Befriends Classic Monsters Using Watson APIs](https://medium.com/ibm-developer-advocacy/a-robot-befriends-classic-monsters-using-watson-apis-part-1-76b1cc64957e)
