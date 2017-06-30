@@ -20,7 +20,7 @@ After data is enriched with Watson APIs, there are several different types of wa
 
 # Authors
 
-Mark Sturdevant (additional acknowledgements TBD)
+Mark Sturdevant
 
 # Code
 
