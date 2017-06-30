@@ -88,4 +88,4 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-Attached in wrike
+TBD
