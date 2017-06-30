@@ -32,7 +32,7 @@ Mark Sturdevant (additional acknowledgements TBD)
 
 # Video
 
-* todo
+* https://www.youtube.com/watch?v=UIkjFo9o3vI
 
 # Overview
 
@@ -81,11 +81,11 @@ When the reader has completed this journey, they will understand how to:
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 * [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate your systems more effectively.
 
-# Blog
-
-* todo
-
 # Links
 
 * [Facebook Analytics Developer Docs](https://developers.facebook.com/docs/analytics)
 * [A Robot Befriends Classic Monsters Using Watson APIs](https://medium.com/ibm-developer-advocacy/a-robot-befriends-classic-monsters-using-watson-apis-part-1-76b1cc64957e)
+
+# Blog
+
+Attached in wrike
