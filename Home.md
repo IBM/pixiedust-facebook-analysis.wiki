@@ -88,4 +88,4 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-TBD
+* http://developer.ibm.com/code/?p=17677&preview=1&_ppp=df731e279c
