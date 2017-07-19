@@ -16,7 +16,7 @@ This developer journey showcases the combined power of Data Science Experience's
 
 This journey is meant to be demonstrated as a guided experiment, rather than an application with one set output. The standard Facebook Analytics export features text from posts, articles, and thumbnails, along with standard Facebook performance metrics such as likes, shares, and impressions. This unstructured content is then enriched with Watson APIs to extract keywords, entities, sentiment, and tone.
 
-After data is enriched with Watson APIs, there are several different types of ways to analyze it. Jupyter notebooks with PixieDust provide a robust, yet flexible method of exploring the unstructured, enriched Facebook content. This journey provides mock Facebook data and a notebook that includes 3 pre-built visualizations to jump start you with uncovering hidden insights.
+After data is enriched with Watson APIs, there are several different types of ways to analyze it. Jupyter notebooks with PixieDust provide a robust, yet flexible method of exploring the unstructured, enriched Facebook content. This journey provides mock Facebook data and a notebook that includes several pre-built visualizations to jump start you with uncovering hidden insights.
 
 # Authors
 
@@ -52,7 +52,7 @@ It is important to note that this journey is meant to be used as a guided experi
 
 After data is enriched with Watson APIs, there are several different types of ways to analyze it. The Data Science Experience provides a robust, yet flexible method of exploring the unstructured, enriched Facebook content.
 
-This journey provides mock Facebook data, a notebook, and comes with 3 pre-built visualizations to jump start you with uncovering hidden insights. It also comes with a DSX Notebook Viewer as an example asset of the type of dashboard you can create as an output to share with the broader management team.
+This journey provides mock Facebook data, a notebook, and comes with several pre-built visualizations to jump start you with uncovering hidden insights.
 
 When the reader has completed this journey, they will understand how to:
 
